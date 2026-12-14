@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef0ff"/><stop offset="1" stop-color="#f1eeff"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#00d2d3"/><stop offset="1" stop-color="#6c5ce7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+
+  <rect x="40" y="36" width="720" height="368" rx="16" fill="#ffffff" stroke="#dcdcea" stroke-width="4"/>
+  <rect x="40" y="36" width="720" height="36" rx="16" fill="#f1f1f8"/>
+  <circle cx="64" cy="54" r="6" fill="#ff6b6b"/><circle cx="84" cy="54" r="6" fill="#f3ba2f"/><circle cx="104" cy="54" r="6" fill="#2ecc71"/>
+  <text x="130" y="59" font-family="Arial" font-size="13" fill="#5f5f78">HRMS Dashboard</text>
+
+  <!-- sidebar -->
+  <rect x="56" y="86" width="120" height="302" rx="10" fill="#f7f7fb"/>
+  <g font-family="Arial" font-size="11">
+    <rect x="66" y="98" width="100" height="24" rx="6" fill="#6c5ce7" fill-opacity=".25"/>
+    <text x="78" y="114" fill="#14141f">Dashboard</text>
+    <text x="78" y="144" fill="#5f5f78">Employees</text>
+    <text x="78" y="170" fill="#5f5f78">Attendance</text>
+    <text x="78" y="196" fill="#5f5f78">Working Hours</text>
+    <text x="78" y="222" fill="#5f5f78">Leave</text>
+    <text x="78" y="248" fill="#5f5f78">Reports</text>
+  </g>
+
+  <!-- stat tiles -->
+  <g font-family="Arial">
+    <rect x="190" y="86" width="132" height="70" rx="10" fill="#f1f1f8"/>
+    <text x="204" y="108" font-size="10" fill="#5f5f78">Total Employees</text>
+    <text x="204" y="140" font-size="24" font-weight="700" fill="#14141f">48</text>
+    <rect x="332" y="86" width="132" height="70" rx="10" fill="#f1f1f8"/>
+    <text x="346" y="108" font-size="10" fill="#5f5f78">Present Today</text>
+    <text x="346" y="140" font-size="24" font-weight="700" fill="#2ecc71">42</text>
+    <rect x="474" y="86" width="132" height="70" rx="10" fill="#f1f1f8"/>
+    <text x="488" y="108" font-size="10" fill="#5f5f78">On Leave</text>
+    <text x="488" y="140" font-size="24" font-weight="700" fill="#f3ba2f">4</text>
+    <rect x="616" y="86" width="128" height="70" rx="10" fill="#f1f1f8"/>
+    <text x="630" y="108" font-size="10" fill="#5f5f78">Avg Working Hrs</text>
+    <text x="630" y="140" font-size="24" font-weight="700" fill="#00d2d3">7.6h</text>
+  </g>
+
+  <!-- working hours chart -->
+  <rect x="190" y="168" width="274" height="220" rx="10" fill="#f1f1f8"/>
+  <text x="204" y="190" font-family="Arial" font-size="11" fill="#5f5f78">Working Hours · This Week</text>
+  <line x1="208" y1="360" x2="448" y2="360" stroke="#dcdcea"/>
+  <g fill="url(#bar)">
+    <rect x="220" y="250" width="26" height="110" rx="4"/><rect x="262" y="232" width="26" height="128" rx="4"/>
+    <rect x="304" y="262" width="26" height="98" rx="4"/><rect x="346" y="226" width="26" height="134" rx="4"/>
+    <rect x="388" y="244" width="26" height="116" rx="4"/>
+  </g>
+  <g font-family="Arial" font-size="9" fill="#5f5f78">
+    <text x="225" y="374">Mon</text><text x="268" y="374">Tue</text><text x="308" y="374">Wed</text><text x="352" y="374">Thu</text><text x="396" y="374">Fri</text>
+  </g>
+
+  <!-- attendance table -->
+  <rect x="474" y="168" width="270" height="220" rx="10" fill="#f1f1f8"/>
+  <text x="488" y="190" font-family="Arial" font-size="11" fill="#5f5f78">Attendance · Today</text>
+  <g font-family="Arial" font-size="10" fill="#14141f">
+    <text x="488" y="214" fill="#5f5f78">Employee</text><text x="590" y="214" fill="#5f5f78">In</text><text x="636" y="214" fill="#5f5f78">Out</text><text x="690" y="214" fill="#5f5f78">Hours</text>
+    <circle cx="496" cy="240" r="8" fill="#6c5ce7"/><text x="510" y="244">EMP-01</text><text x="590" y="244">09:02</text><text x="636" y="244">18:10</text><text x="690" y="244" fill="#2ecc71">8.1h</text>
+    <circle cx="496" cy="270" r="8" fill="#00b4d8"/><text x="510" y="274">EMP-02</text><text x="590" y="274">09:15</text><text x="636" y="274">17:40</text><text x="690" y="274" fill="#2ecc71">7.4h</text>
+    <circle cx="496" cy="300" r="8" fill="#e0234e"/><text x="510" y="304">EMP-03</text><text x="590" y="304">10:30</text><text x="636" y="304">16:45</text><text x="690" y="304" fill="#f3ba2f">5.2h</text>
+    <circle cx="496" cy="330" r="8" fill="#5fa04e"/><text x="510" y="334">EMP-04</text><text x="590" y="334">08:55</text><text x="636" y="334">17:50</text><text x="690" y="334" fill="#2ecc71">7.9h</text>
+    <circle cx="496" cy="360" r="8" fill="#f59e0b"/><text x="510" y="364">EMP-05</text><text x="590" y="364" fill="#f3ba2f">Leave</text><text x="636" y="364" fill="#5f5f78">—</text><text x="690" y="364" fill="#5f5f78">—</text>
+  </g>
+
+  <text x="400" y="452" text-anchor="middle" font-family="Arial" font-size="20" font-weight="700" fill="#14141f">HRMS · Employees · Attendance · Working Hours</text>
+</svg>

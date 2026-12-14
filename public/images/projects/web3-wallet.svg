@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a1238"/><stop offset="1" stop-color="#0a2a3a"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6c5ce7"/><stop offset="1" stop-color="#00d2d3"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+
+  <!-- chain network background -->
+  <g stroke="#6c5ce7" stroke-opacity=".35" stroke-width="2">
+    <line x1="30" y1="420" x2="120" y2="470"/><line x1="770" y1="30" x2="700" y2="20"/>
+    <line x1="770" y1="420" x2="700" y2="470"/>
+  </g>
+  <g fill="#14141f" stroke="#00d2d3" stroke-width="3">
+    <circle cx="30" cy="420" r="9"/><circle cx="120" cy="470" r="7"/>
+    <circle cx="770" cy="30" r="9"/><circle cx="700" cy="20" r="6"/>
+    <circle cx="770" cy="420" r="9"/><circle cx="700" cy="470" r="7"/>
+  </g>
+
+  <!-- ===== Web wallet (browser) ===== -->
+  <rect x="40" y="40" width="500" height="340" rx="16" fill="#0b0b12" stroke="#2a2a3d" stroke-width="4"/>
+  <rect x="40" y="40" width="500" height="36" rx="16" fill="#1c1c2b"/>
+  <circle cx="64" cy="58" r="6" fill="#ff6b6b"/><circle cx="84" cy="58" r="6" fill="#f3ba2f"/><circle cx="104" cy="58" r="6" fill="#2ecc71"/>
+  <rect x="130" y="48" width="220" height="20" rx="10" fill="#0b0b12"/>
+  <text x="142" y="62" font-family="Arial" font-size="10" fill="#9a9ab0">app.yourwallet.io</text>
+
+  <!-- sidebar -->
+  <rect x="56" y="92" width="110" height="272" rx="10" fill="#14141f"/>
+  <g font-family="Arial" font-size="11">
+    <rect x="66" y="104" width="90" height="24" rx="6" fill="#6c5ce7" fill-opacity=".25"/>
+    <text x="76" y="120" fill="#eaeaf2">Dashboard</text>
+    <text x="76" y="150" fill="#9a9ab0">Send</text>
+    <text x="76" y="176" fill="#9a9ab0">Receive</text>
+    <text x="76" y="202" fill="#9a9ab0">Swap</text>
+    <text x="76" y="228" fill="#9a9ab0">dApps</text>
+    <text x="76" y="254" fill="#9a9ab0">History</text>
+  </g>
+  <!-- network selector -->
+  <rect x="66" y="320" width="90" height="30" rx="8" fill="#1c1c2b" stroke="#2a2a3d"/>
+  <circle cx="82" cy="335" r="7" fill="#627eea"/>
+  <text x="96" y="339" font-family="Arial" font-size="10" fill="#eaeaf2">Ethereum ▾</text>
+
+  <!-- balance card -->
+  <rect x="180" y="92" width="344" height="86" rx="12" fill="url(#card)"/>
+  <text x="198" y="118" font-family="Arial" font-size="12" fill="#fff" opacity=".85">Total Balance · 4 chains</text>
+  <text x="198" y="154" font-family="Arial" font-size="28" font-weight="700" fill="#fff">$12,480.52</text>
+  <rect x="428" y="140" width="40" height="24" rx="12" fill="#fff" fill-opacity=".25"/>
+  <text x="436" y="156" font-family="Arial" font-size="10" fill="#fff">Send</text>
+  <rect x="474" y="140" width="40" height="24" rx="12" fill="#fff"/>
+  <text x="480" y="156" font-family="Arial" font-size="10" fill="#6c5ce7">Recv</text>
+
+  <!-- assets table -->
+  <rect x="180" y="190" width="214" height="174" rx="12" fill="#1c1c2b"/>
+  <text x="194" y="212" font-family="Arial" font-size="11" fill="#9a9ab0">Assets</text>
+  <g font-family="Arial" font-size="11" fill="#eaeaf2">
+    <circle cx="204" cy="236" r="9" fill="#627eea"/><text x="220" y="240">ETH</text><text x="340" y="240">2.41</text>
+    <circle cx="204" cy="268" r="9" fill="#f3ba2f"/><text x="220" y="272">BNB</text><text x="340" y="272">8.20</text>
+    <circle cx="204" cy="300" r="9" fill="#8247e5"/><text x="220" y="304">MATIC</text><text x="340" y="304">950</text>
+    <circle cx="204" cy="332" r="9" fill="#14f195"/><text x="220" y="336">SOL</text><text x="340" y="336">31.5</text>
+  </g>
+
+  <!-- chart -->
+  <rect x="404" y="190" width="120" height="174" rx="12" fill="#1c1c2b"/>
+  <text x="416" y="212" font-family="Arial" font-size="11" fill="#9a9ab0">Portfolio</text>
+  <circle cx="464" cy="282" r="42" fill="none" stroke="#2a2a3d" stroke-width="14"/>
+  <circle cx="464" cy="282" r="42" fill="none" stroke="#627eea" stroke-width="14" stroke-dasharray="110 264" transform="rotate(-90 464 282)"/>
+  <circle cx="464" cy="282" r="42" fill="none" stroke="#f3ba2f" stroke-width="14" stroke-dasharray="60 264" stroke-dashoffset="-110" transform="rotate(-90 464 282)"/>
+  <circle cx="464" cy="282" r="42" fill="none" stroke="#8247e5" stroke-width="14" stroke-dasharray="50 264" stroke-dashoffset="-170" transform="rotate(-90 464 282)"/>
+  <circle cx="464" cy="282" r="42" fill="none" stroke="#14f195" stroke-width="14" stroke-dasharray="44 264" stroke-dashoffset="-220" transform="rotate(-90 464 282)"/>
+
+  <!-- ===== Mobile wallet ===== -->
+  <rect x="580" y="50" width="170" height="350" rx="28" fill="#0b0b12" stroke="#2a2a3d" stroke-width="4"/>
+  <rect x="640" y="60" width="50" height="8" rx="4" fill="#2a2a3d"/>
+  <rect x="594" y="80" width="142" height="80" rx="14" fill="url(#card)"/>
+  <text x="606" y="104" font-family="Arial" font-size="10" fill="#fff" opacity=".85">Total Balance</text>
+  <text x="606" y="134" font-family="Arial" font-size="20" font-weight="700" fill="#fff">$12,480</text>
+  <g font-family="Arial" font-size="11" fill="#eaeaf2">
+    <rect x="594" y="172" width="142" height="36" rx="10" fill="#1c1c2b"/>
+    <circle cx="612" cy="190" r="9" fill="#627eea"/><text x="628" y="194">ETH</text><text x="696" y="194">2.41</text>
+    <rect x="594" y="214" width="142" height="36" rx="10" fill="#1c1c2b"/>
+    <circle cx="612" cy="232" r="9" fill="#f3ba2f"/><text x="628" y="236">BNB</text><text x="696" y="236">8.20</text>
+    <rect x="594" y="256" width="142" height="36" rx="10" fill="#1c1c2b"/>
+    <circle cx="612" cy="274" r="9" fill="#8247e5"/><text x="628" y="278">MATIC</text><text x="696" y="278">950</text>
+    <rect x="594" y="298" width="142" height="36" rx="10" fill="#1c1c2b"/>
+    <circle cx="612" cy="316" r="9" fill="#14f195"/><text x="628" y="320">SOL</text><text x="696" y="320">31.5</text>
+  </g>
+  <rect x="594" y="348" width="66" height="28" rx="14" fill="#6c5ce7"/>
+  <text x="611" y="367" font-family="Arial" font-size="11" font-weight="700" fill="#fff">Send</text>
+  <rect x="670" y="348" width="66" height="28" rx="14" fill="none" stroke="#00d2d3" stroke-width="2"/>
+  <text x="680" y="367" font-family="Arial" font-size="11" font-weight="700" fill="#00d2d3">Receive</text>
+
+  <text x="400" y="450" text-anchor="middle" font-family="Arial" font-size="20" font-weight="700" fill="#eaeaf2">Web3 Multi-Chain Wallet · Web + Mobile</text>
+</svg>

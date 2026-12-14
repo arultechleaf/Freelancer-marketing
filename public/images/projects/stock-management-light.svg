@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef2ff"/><stop offset="1" stop-color="#e3f7f4"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#00d2d3"/><stop offset="1" stop-color="#6c5ce7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+
+  <!-- web dashboard (laptop) -->
+  <rect x="60" y="50" width="500" height="320" rx="16" fill="#ffffff" stroke="#dcdcea" stroke-width="4"/>
+  <rect x="60" y="50" width="500" height="36" rx="16" fill="#f1f1f8"/>
+  <circle cx="84" cy="68" r="6" fill="#ff6b6b"/><circle cx="104" cy="68" r="6" fill="#f3ba2f"/><circle cx="124" cy="68" r="6" fill="#2ecc71"/>
+  <text x="150" y="73" font-family="Arial" font-size="13" fill="#5f5f78">Stock Dashboard</text>
+
+  <!-- stat tiles -->
+  <g font-family="Arial">
+    <rect x="80" y="104" width="145" height="62" rx="10" fill="#f1f1f8"/>
+    <text x="94" y="126" font-size="11" fill="#5f5f78">Total Items</text>
+    <text x="94" y="152" font-size="20" font-weight="700" fill="#14141f">1,240</text>
+    <rect x="237" y="104" width="145" height="62" rx="10" fill="#f1f1f8"/>
+    <text x="251" y="126" font-size="11" fill="#5f5f78">Low Stock</text>
+    <text x="251" y="152" font-size="20" font-weight="700" fill="#ff6b6b">18</text>
+    <rect x="394" y="104" width="145" height="62" rx="10" fill="#f1f1f8"/>
+    <text x="408" y="126" font-size="11" fill="#5f5f78">Deliveries Today</text>
+    <text x="408" y="152" font-size="20" font-weight="700" fill="#2ecc71">36</text>
+  </g>
+
+  <!-- bar chart -->
+  <rect x="80" y="180" width="300" height="172" rx="10" fill="#f1f1f8"/>
+  <text x="94" y="202" font-family="Arial" font-size="11" fill="#5f5f78">Stock In / Out</text>
+  <g fill="url(#bar)">
+    <rect x="100" y="270" width="22" height="70" rx="4"/><rect x="140" y="240" width="22" height="100" rx="4"/>
+    <rect x="180" y="290" width="22" height="50" rx="4"/><rect x="220" y="220" width="22" height="120" rx="4"/>
+    <rect x="260" y="255" width="22" height="85" rx="4"/><rect x="300" y="230" width="22" height="110" rx="4"/>
+    <rect x="340" y="275" width="22" height="65" rx="4"/>
+  </g>
+
+  <!-- table -->
+  <rect x="394" y="180" width="145" height="172" rx="10" fill="#f1f1f8"/>
+  <text x="408" y="202" font-family="Arial" font-size="11" fill="#5f5f78">MySQL · Products</text>
+  <g fill="#dcdcea">
+    <rect x="408" y="216" width="117" height="18" rx="4"/><rect x="408" y="242" width="117" height="18" rx="4"/>
+    <rect x="408" y="268" width="117" height="18" rx="4"/><rect x="408" y="294" width="117" height="18" rx="4"/>
+    <rect x="408" y="320" width="117" height="18" rx="4"/>
+  </g>
+  <rect x="60" y="370" width="500" height="14" rx="7" fill="#dcdcea"/>
+
+  <!-- mobile app -->
+  <rect x="600" y="70" width="150" height="300" rx="24" fill="#ffffff" stroke="#dcdcea" stroke-width="4"/>
+  <text x="675" y="104" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#14141f">Deliveries</text>
+  <g font-family="Arial" font-size="10">
+    <rect x="614" y="118" width="122" height="54" rx="10" fill="#f1f1f8"/>
+    <text x="626" y="138" fill="#14141f">Order #1042</text>
+    <rect x="626" y="148" width="64" height="16" rx="8" fill="#2ecc71" fill-opacity=".2"/>
+    <text x="634" y="160" fill="#2ecc71">Delivered</text>
+    <rect x="614" y="180" width="122" height="54" rx="10" fill="#f1f1f8"/>
+    <text x="626" y="200" fill="#14141f">Order #1043</text>
+    <rect x="626" y="210" width="64" height="16" rx="8" fill="#00d2d3" fill-opacity=".2"/>
+    <text x="633" y="222" fill="#00d2d3">On the way</text>
+    <rect x="614" y="242" width="122" height="54" rx="10" fill="#f1f1f8"/>
+    <text x="626" y="262" fill="#14141f">Order #1044</text>
+    <rect x="626" y="272" width="64" height="16" rx="8" fill="#f3ba2f" fill-opacity=".2"/>
+    <text x="638" y="284" fill="#f3ba2f">Packing</text>
+  </g>
+  <rect x="614" y="310" width="122" height="34" rx="17" fill="#6c5ce7"/>
+  <text x="675" y="332" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#fff">+ New Delivery</text>
+
+  <text x="400" y="450" text-anchor="middle" font-family="Arial" font-size="20" font-weight="700" fill="#14141f">Stock Management &amp; Delivery · Web + Mobile</text>
+</svg>

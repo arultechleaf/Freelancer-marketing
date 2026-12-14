@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef2ff"/><stop offset="1" stop-color="#e3f7f4"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+
+  <rect x="40" y="36" width="720" height="368" rx="16" fill="#ffffff" stroke="#dcdcea" stroke-width="4"/>
+  <rect x="40" y="36" width="720" height="36" rx="16" fill="#f1f1f8"/>
+  <circle cx="64" cy="54" r="6" fill="#ff6b6b"/><circle cx="84" cy="54" r="6" fill="#f3ba2f"/><circle cx="104" cy="54" r="6" fill="#2ecc71"/>
+  <text x="130" y="59" font-family="Arial" font-size="13" fill="#5f5f78">CCTV Camera Analytics</text>
+  <circle cx="724" cy="54" r="5" fill="#ff6b6b"/><text x="680" y="58" font-family="Arial" font-size="10" fill="#ff6b6b">LIVE</text>
+
+  <!-- CAM 01 -->
+  <rect x="58" y="86" width="250" height="148" rx="10" fill="#f7f7fb" stroke="#dcdcea"/>
+  <text x="70" y="104" font-family="Arial" font-size="10" fill="#5f5f78">CAM 01 · Floor A</text>
+  <rect x="78" y="190" width="210" height="10" rx="3" fill="#dcdcea"/>
+  <g fill="#c9c9da">
+    <circle cx="120" cy="140" r="14"/><rect x="104" y="156" width="32" height="34" rx="10"/>
+    <circle cx="230" cy="140" r="14"/><rect x="214" y="156" width="32" height="34" rx="10"/>
+  </g>
+  <g fill="#f1f1f8" stroke="#00d2d3" stroke-width="1.5"><rect x="140" y="170" width="34" height="20" rx="2"/><rect x="186" y="170" width="34" height="20" rx="2"/></g>
+  <g fill="none" stroke-width="2">
+    <rect x="98" y="118" width="46" height="76" rx="4" stroke="#2ecc71"/><rect x="208" y="118" width="46" height="76" rx="4" stroke="#2ecc71"/>
+    <rect x="136" y="164" width="42" height="30" rx="3" stroke="#00d2d3"/><rect x="182" y="164" width="42" height="30" rx="3" stroke="#00d2d3"/>
+  </g>
+  <g font-family="Arial" font-size="9" font-weight="700">
+    <rect x="98" y="108" width="62" height="12" rx="3" fill="#2ecc71"/><text x="102" y="117" fill="#0a0a0f">Person · Working</text>
+    <rect x="208" y="108" width="62" height="12" rx="3" fill="#2ecc71"/><text x="212" y="117" fill="#0a0a0f">Person · Working</text>
+    <rect x="136" y="206" width="38" height="12" rx="3" fill="#00d2d3"/><text x="140" y="215" fill="#0a0a0f">Laptop</text>
+    <rect x="182" y="206" width="38" height="12" rx="3" fill="#00d2d3"/><text x="186" y="215" fill="#0a0a0f">Laptop</text>
+  </g>
+
+  <!-- CAM 02 -->
+  <rect x="320" y="86" width="250" height="148" rx="10" fill="#f7f7fb" stroke="#dcdcea"/>
+  <text x="332" y="104" font-family="Arial" font-size="10" fill="#5f5f78">CAM 02 · Floor B</text>
+  <rect x="340" y="190" width="210" height="10" rx="3" fill="#dcdcea"/>
+  <g fill="#c9c9da"><circle cx="400" cy="140" r="14"/><rect x="384" y="156" width="32" height="34" rx="10"/></g>
+  <rect x="378" y="118" width="46" height="76" rx="4" fill="none" stroke="#f3ba2f" stroke-width="2"/>
+  <rect x="378" y="108" width="50" height="12" rx="3" fill="#f3ba2f"/>
+  <text x="382" y="117" font-family="Arial" font-size="9" font-weight="700" fill="#0a0a0f">Person · Idle</text>
+  <rect x="490" y="160" width="22" height="30" rx="3" fill="none" stroke="#ff6b6b" stroke-width="2" stroke-dasharray="3 3"/>
+  <text x="472" y="215" font-family="Arial" font-size="9" fill="#ff6b6b">Empty desk</text>
+
+  <!-- CAM 03 -->
+  <rect x="58" y="244" width="250" height="144" rx="10" fill="#f7f7fb" stroke="#dcdcea"/>
+  <text x="70" y="262" font-family="Arial" font-size="10" fill="#5f5f78">CAM 03 · Meeting Room</text>
+  <ellipse cx="183" cy="340" rx="80" ry="18" fill="#dcdcea"/>
+  <g fill="#c9c9da"><circle cx="120" cy="300" r="12"/><circle cx="183" cy="292" r="12"/><circle cx="246" cy="300" r="12"/></g>
+  <g fill="none" stroke="#2ecc71" stroke-width="2">
+    <rect x="104" y="284" width="32" height="34" rx="4"/><rect x="167" y="276" width="32" height="34" rx="4"/><rect x="230" y="284" width="32" height="34" rx="4"/>
+  </g>
+  <rect x="70" y="364" width="80" height="14" rx="4" fill="#2ecc71" fill-opacity=".2"/>
+  <text x="76" y="374" font-family="Arial" font-size="9" fill="#2ecc71">3 people detected</text>
+
+  <!-- CAM 04 -->
+  <rect x="320" y="244" width="250" height="144" rx="10" fill="#f7f7fb" stroke="#dcdcea"/>
+  <text x="332" y="262" font-family="Arial" font-size="10" fill="#5f5f78">CAM 04 · Entrance</text>
+  <rect x="420" y="280" width="50" height="90" rx="4" fill="#dcdcea"/>
+  <g fill="#c9c9da"><circle cx="380" cy="310" r="12"/><rect x="366" y="324" width="28" height="40" rx="8"/></g>
+  <rect x="360" y="294" width="40" height="74" rx="4" fill="none" stroke="#00d2d3" stroke-width="2"/>
+  <text x="482" y="320" font-family="Arial" font-size="9" fill="#00d2d3">IN  → 26</text>
+  <text x="482" y="338" font-family="Arial" font-size="9" fill="#5f5f78">OUT ← 2</text>
+
+
+  <!-- AI movement tracking across cameras -->
+  <path d="M380 300 C 330 300, 320 250, 300 240 S 240 220, 231 196" fill="none" stroke="#ff6bcb" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <circle cx="380" cy="300" r="5" fill="#ff6bcb"/><circle cx="231" cy="196" r="5" fill="#ff6bcb"/>
+  <rect x="238" y="228" width="132" height="18" rx="9" fill="#ff6bcb"/>
+  <text x="246" y="241" font-family="Arial" font-size="10" font-weight="700" fill="#0a0a0f">AI Track #07 · CAM 04 → 01</text>
+
+  <!-- stats -->
+  <g font-family="Arial">
+    <rect x="582" y="86" width="162" height="70" rx="10" fill="#f1f1f8"/>
+    <text x="596" y="108" font-size="10" fill="#5f5f78">People Count</text>
+    <text x="596" y="140" font-size="24" font-weight="700" fill="#14141f">24</text>
+    <rect x="582" y="164" width="162" height="70" rx="10" fill="#f1f1f8"/>
+    <text x="596" y="186" font-size="10" fill="#5f5f78">Laptops Active</text>
+    <text x="596" y="218" font-size="24" font-weight="700" fill="#00d2d3">21</text>
+    <rect x="582" y="244" width="162" height="70" rx="10" fill="#f1f1f8"/>
+    <text x="596" y="266" font-family="Arial" font-size="10" fill="#5f5f78">Working / Idle</text>
+    <text x="596" y="298" font-size="24" font-weight="700" fill="#2ecc71">19<tspan fill="#5f5f78" font-size="16"> / </tspan><tspan fill="#f3ba2f">5</tspan></text>
+    <rect x="582" y="322" width="162" height="66" rx="10" fill="#f1f1f8"/>
+    <text x="596" y="344" font-size="10" fill="#5f5f78">Cameras Online</text>
+    <text x="596" y="374" font-size="20" font-weight="700" fill="#14141f">4 / 4</text>
+  </g>
+
+  <text x="400" y="452" text-anchor="middle" font-family="Arial" font-size="20" font-weight="700" fill="#14141f">AI CCTV Analytics · Human Movement Across All Cameras</text>
+</svg>
