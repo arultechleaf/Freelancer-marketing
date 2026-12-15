@@ -13,9 +13,9 @@ export default function AboutPage() {
     <>
       <section className="section page-header">
         <Container className="narrow">
-          <SectionTitle eyebrow="About me" title="Designer. Developer. Problem solver." />
-          <p className="lead">I&apos;m a freelance web developer with 3+ years of experience helping brands launch fast, beautiful websites.</p>
-          <p>I care about performance, accessibility and clear communication. Every project gets my full attention from first call to launch day and beyond.</p>
+          <SectionTitle eyebrow="About Arvex" title="Technology. Design. Problem solving." />
+          <p className="lead">Arvex Technology brings 3+ years of experience helping brands launch fast, beautiful websites.</p>
+          <p>We care about performance, accessibility, and clear communication. Every project gets our full attention from first call to launch day and beyond.</p>
         </Container>
       </section>
       <TechStack skills={ServiceController.getSkills()} />

@@ -14,9 +14,9 @@ export default function AboutPreview() {
     <section className="section">
       <Container className="split">
         <div>
-          <SectionTitle eyebrow="About" title="Hi, I'm your next web partner" align="left" />
-          <p className="lead">I help startups and small businesses launch websites that look great and perform even better.</p>
-          <Button href="/about" variant="ghost">More about me →</Button>
+          <SectionTitle eyebrow="About Arvex" title="Your next technology partner" align="left" />
+          <p className="lead">We help startups and small businesses launch websites that look great and perform even better.</p>
+          <Button href="/about" variant="ghost">More about Arvex →</Button>
         </div>
         <div className="stats">
           {stats.map((s) => <div key={s.label} className="stats__item"><strong><CountUp to={s.to} suffix={s.suffix} /></strong><span>{s.label}</span></div>)}

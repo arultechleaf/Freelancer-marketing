@@ -33,7 +33,7 @@ export default function Navbar() {
         </nav>
         <div className="navbar__actions">
           <ThemeToggle />
-          <div className="navbar__cta"><Button href="/contact" size="sm">Hire Me</Button></div>
+          <div className="navbar__cta"><Button href="/contact" size="sm">Contact Us</Button></div>
           <button className="navbar__toggle" aria-label="Open menu" aria-expanded={open} aria-controls="mobile-navigation" onClick={() => setOpen(true)}>☰</button>
         </div>
       </div>

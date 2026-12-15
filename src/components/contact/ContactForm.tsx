@@ -41,7 +41,7 @@ export default function ContactForm() {
       <Button type="submit" disabled={status === "loading"}>
         {status === "loading" ? "Sending..." : "Send message"}
       </Button>
-      {status === "success" && <p className="form__success">Thanks! I&apos;ll reply within 24 hours.</p>}
+      {status === "success" && <p className="form__success">Thanks! We&apos;ll reply within 24 hours.</p>}
     </form>
   );
 }

@@ -2,6 +2,7 @@ import Button from "@/components/ui/Button";
 import Container from "@/components/ui/Container";
 import TechLogo, { type TechLogoName } from "@/components/ui/TechLogo";
 import RotatingWords from "@/components/animations/RotatingWords";
+import { siteConfig } from "@/config/site";
 
 const orbit: { logo: TechLogoName; color: string; name: string }[] = [
   { logo: "react", color: "#149eca", name: "React" },
@@ -26,14 +27,14 @@ export default function Hero() {
       <Container className="hero__inner">
         <div className="hero__content">
           <span className="hero__eyebrow hero-in" style={{ animationDelay: "0ms" }}>
-            <span className="hero__dot" /> Available for freelance work
+            <span className="hero__dot" /> {siteConfig.tagline}
           </span>
           <h1 className="hero__title hero-in" style={{ animationDelay: "120ms" }}>
-            <span className="hero__title-line">I build web &amp; mobile apps that</span>
+            <span className="hero__title-line">We build web &amp; mobile apps that</span>
             <RotatingWords words={["grow your business", "convert visitors", "scale on Web3", "delight users"]} />
           </h1>
           <p className="hero__subtitle hero-in" style={{ animationDelay: "240ms" }}>
-            Freelance full-stack developer crafting fast, modern web apps, mobile apps and blockchain solutions.
+            Arvex creates fast, modern web apps, mobile apps, and blockchain solutions.
           </p>
           <div className="actions hero-in" style={{ animationDelay: "360ms" }}>
             <Button href="/contact" size="lg" className="btn--shine">Start a project</Button>

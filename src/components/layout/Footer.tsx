@@ -8,7 +8,7 @@ export default function Footer() {
       <div className="container footer__inner">
         <div>
           <h3 className="footer__brand">{siteConfig.name}</h3>
-          <p className="footer__text">{siteConfig.description}</p>
+          <p className="footer__text">{siteConfig.tagline}</p>
         </div>
         <nav className="footer__links">
           {navigation.map((n) => <Link key={n.href} href={n.href}>{n.label}</Link>)}

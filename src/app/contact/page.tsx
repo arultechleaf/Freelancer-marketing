@@ -12,7 +12,7 @@ export default function ContactPage() {
       <Container className="split">
         <div>
           <SectionTitle eyebrow="Contact" title="Let's work together" align="left" />
-          <p className="lead">Tell me about your project and I&apos;ll get back to you within 24 hours.</p>
+          <p className="lead">Tell us about your project and we&apos;ll get back to you within 24 hours.</p>
           <p>Email: <a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a></p>
         </div>
         <div className="card"><ContactForm /></div>

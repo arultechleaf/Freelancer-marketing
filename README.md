@@ -1,4 +1,4 @@
-# Freelancer Marketing Site (Next.js + MVC)
+# Arvex - Next-generation technology
 
 ```
 npm install
