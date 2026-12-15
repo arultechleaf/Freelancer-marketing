@@ -35,7 +35,6 @@ export default function MobileMenu({ open, onClose }: { open: boolean; onClose: 
               >
                 <Icon name={item.icon} size={20} />
                 <span>{item.label}</span>
-                <span className="mobile-menu__arrow" aria-hidden="true">→</span>
               </Link>
             );
           })}

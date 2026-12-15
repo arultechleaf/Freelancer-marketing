@@ -4,7 +4,6 @@ import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { navigation } from "@/data/navigation";
-import { siteConfig } from "@/config/site";
 import { useScrollProgress } from "@/hooks/useScrollProgress";
 import { cn } from "@/lib/utils";
 import Button from "@/components/ui/Button";
@@ -20,8 +19,14 @@ export default function Navbar() {
     <header className="navbar">
       <div className="container navbar__inner">
         <Link href="/" className="navbar__brand">
-          <Image src="/logo.svg" alt="" width={32} height={32} />
-          <span>{siteConfig.name}</span>
+          <Image
+            className="navbar__logo"
+            src="/arvex-logo.png"
+            alt="Arvex Technology"
+            width={330}
+            height={94}
+            priority
+          />
         </Link>
         <nav className="navbar__links">
           {navigation.map((item) => (

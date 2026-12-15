@@ -14,6 +14,17 @@ export const projects: Project[] = [
     year: 2025,
     featured: true,
     results: ["Attendance tracking", "Auto working-hours calculation", "Leave management"],
+    flow: [
+      { title: "Add employees", text: "HR creates employee profiles with department, role and shift timings." },
+      { title: "Check in & check out", text: "Employees mark check-in and check-out each day; times are recorded automatically." },
+      { title: "Hours calculated", text: "The system calculates daily and weekly working hours from the attendance records." },
+      {
+        title: "Apply for leave",
+        text: "Employees request leave from the app.",
+        decision: { question: "Manager approves?", no: "Leave rejected, employee notified" },
+      },
+      { title: "Dashboard & reports", text: "Leave balance updates; managers see who is present, working-hour charts and reports." },
+    ],
   },
   {
     slug: "cctv-camera-analytics",
@@ -28,6 +39,13 @@ export const projects: Project[] = [
     year: 2025,
     featured: true,
     results: ["Movement tracking across all cameras", "People count per camera", "Laptop usage detection", "Working / idle status"],
+    flow: [
+      { title: "Connect cameras", text: "All office CCTV cameras stream video to the analytics server." },
+      { title: "Detect people", text: "AI detects each person in every frame and counts people per camera." },
+      { title: "Track movement", text: "Each person is followed from camera to camera across the whole office." },
+      { title: "Detect activity", text: "The system checks whether each person is working on a laptop or idle, and which desks are empty." },
+      { title: "Live dashboard", text: "Counts, movement and working / idle status appear live on the dashboard." },
+    ],
   },
   {
     slug: "web3-multichain-wallet",
@@ -42,6 +60,17 @@ export const projects: Project[] = [
     year: 2025,
     featured: true,
     results: ["Multi-chain support", "Mobile + Web apps", "dApp connect"],
+    flow: [
+      { title: "Create or import", text: "Users create a new wallet or import one with a recovery phrase; keys stay on their device." },
+      { title: "Choose a network", text: "Switch between supported blockchains from one app." },
+      { title: "Send & receive", text: "Send and receive tokens, with balances shown per network." },
+      {
+        title: "Connect to dApps",
+        text: "Securely connect the wallet to decentralized apps.",
+        decision: { question: "User approves transaction?", no: "Transaction cancelled" },
+      },
+      { title: "Track history", text: "View full transaction history on mobile or web." },
+    ],
   },
   {
     slug: "stock-management-delivery",
@@ -56,6 +85,13 @@ export const projects: Project[] = [
     year: 2025,
     featured: true,
     results: ["Web + Mobile apps", "Real-time stock levels", "Delivery tracking", "Stock conversion"],
+    flow: [
+      { title: "Stock in", text: "New stock is added and saved in the MySQL database." },
+      { title: "Convert stock", text: "Stock is converted between units and products as needed." },
+      { title: "Monitor levels", text: "Real-time stock levels with low-stock alerts and in/out history." },
+      { title: "Assign delivery", text: "Orders are assigned to delivery staff and tracked by status." },
+      { title: "Record & report", text: "Stock and delivery transactions are recorded on the blockchain network, and owners get reports." },
+    ],
   },
   {
     slug: "commercial-web-custom-apps",
@@ -70,5 +106,12 @@ export const projects: Project[] = [
     year: 2024,
     featured: true,
     results: ["Commercial websites", "Custom UI design", "Mobile apps"],
+    flow: [
+      { title: "Discover", text: "Understand the client's business, brand and goals." },
+      { title: "Wireframe", text: "Plan pages and screens with simple wireframes." },
+      { title: "Design UI", text: "Create a custom UI that matches the brand and workflow." },
+      { title: "Build", text: "Develop the responsive website or cross-platform mobile app." },
+      { title: "Launch", text: "Test, deploy and hand over, with support after launch." },
+    ],
   },
 ];

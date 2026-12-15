@@ -13,4 +13,13 @@ export interface Project {
   featured?: boolean;
   liveUrl?: string;
   results?: string[];
+  /** Step-by-step "How it works" flow shown on the project page. */
+  flow?: FlowStep[];
+}
+
+export interface FlowStep {
+  title: string;
+  text: string;
+  /** Optional decision after this step: "Yes" continues down, "No" branches to the side. */
+  decision?: { question: string; no: string };
 }

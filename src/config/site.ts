@@ -4,6 +4,25 @@ export const siteConfig = {
   title: "Arvex Technology | Next-generation technology",
   description: "Arvex Technology builds modern web, mobile, and blockchain solutions for growing businesses.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
-  email: "hello@example.com",
-  socials: { github: "https://github.com", linkedin: "https://linkedin.com", twitter: "https://x.com" },
+  email: "arulkuamr471937141@gmail.com",
+  phone: "+91 90254 41372",
+  phoneHref: "tel:+919025441372",
+  whatsappHref: "https://wa.me/919025441372",
+  address: [
+    "453, Krinakovail Street",
+    "Mottur Village, Kumarajuprt Post",
+    "Pallipet Taluk, Thiruvalur District",
+    "Tamil Nadu, India",
+  ],
+  /** Google Maps search for the address above; opens in Maps when clicked. */
+  get mapsUrl() {
+    return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${this.name}, ${this.address.join(", ")}`)}`;
+  },
+  socials: {
+    whatsapp: "https://wa.me/919025441372",
+    instagram: "https://www.instagram.com/techsoftware_a25",
+    github: "https://github.com",
+    linkedin: "https://linkedin.com",
+    twitter: "https://x.com",
+  },
 };
