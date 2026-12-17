@@ -4,14 +4,14 @@ export const siteConfig = {
   title: "Arvex Technology | Next-generation technology",
   description: "Arvex Technology builds modern web, mobile, and blockchain solutions for growing businesses.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
-  email: "arulkuamr471937141@gmail.com",
+  email: "arulkumar471937141@gmail.com",
   phone: "+91 90254 41372",
   phoneHref: "tel:+919025441372",
   whatsappHref: "https://wa.me/919025441372",
   address: [
-    "453, Krinakovail Street",
+    "453, Krinar kovail Street",
     "Mottur Village, Kumarajuprt Post",
-    "Pallipet Taluk, Thiruvalur District",
+    "Pallipet Taluk, Thiruvalur District, Chennai, 631203",
     "Tamil Nadu, India",
   ],
   /** Google Maps search for the address above; opens in Maps when clicked. */

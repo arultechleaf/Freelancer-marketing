@@ -23,8 +23,8 @@ export default function Navbar() {
             className="navbar__logo"
             src="/arvex-logo.png"
             alt="Arvex Technology"
-            width={330}
-            height={94}
+            width={239}
+            height={35}
             priority
           />
         </Link>
