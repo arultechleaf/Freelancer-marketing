@@ -461,6 +461,7 @@ a.card.case-study:hover { transform: none; box-shadow: var(--shadow); }
   content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1px; z-index: -1;
   background: conic-gradient(from var(--angle, 0deg), transparent 0 60%, var(--color-primary), var(--color-accent), transparent 90%);
   -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
   -webkit-mask-composite: xor; mask-composite: exclude;
   opacity: 0; transition: opacity 0.4s;
   animation: borderSpin 3s linear infinite;
