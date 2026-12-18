@@ -17,8 +17,8 @@ export default function Navbar() {
   const [open, setOpen] = useState(false);
   return (
     <header className="navbar">
-      <div className="container navbar__inner">
-        <Link href="/" className="navbar__brand">
+      <div className="navbar__inner">
+        <Link href="/">
           <Image
             className="navbar__logo"
             src="/arvex-logo.png"

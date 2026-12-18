@@ -19,7 +19,7 @@ export default async function ProjectPage({ params }: Props) {
   const project = ProjectController.getBySlug((await params).slug);
   if (!project) notFound();
   return (
-    <section className="section page-header">
+    <section className="section page-header page-header--nested">
       <Container><ProjectDetails project={project} /></Container>
     </section>
   );
