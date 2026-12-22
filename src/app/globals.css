@@ -877,3 +877,9 @@ a.card.case-study:hover { transform: none; box-shadow: var(--shadow); }
 @media (max-width: 340px) {
   .hero .actions { grid-template-columns: 1fr; }
 }
+
+/* ===== Brand: icon + name only, no box ===== */
+.navbar__brand { display: inline-flex; align-items: center; gap: 0.55rem; color: var(--color-text); text-decoration: none; background: none; padding: 0; }
+.navbar__logo { width: 30px; height: 30px; flex: none; }
+.navbar__name { font-size: 1.1rem; font-weight: 700; letter-spacing: -0.01em; white-space: nowrap; }
+@media (max-width: 380px) { .navbar__name { font-size: 1rem; } .navbar__logo { width: 26px; height: 26px; } }

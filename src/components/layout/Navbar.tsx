@@ -18,15 +18,9 @@ export default function Navbar() {
   return (
     <header className="navbar">
       <div className="navbar__inner">
-        <Link href="/">
-          <Image
-            className="navbar__logo"
-            src="/arvex-logo.png"
-            alt="Arvex Technology"
-            width={239}
-            height={35}
-            priority
-          />
+        <Link href="/" className="navbar__brand" aria-label="Arvex Technology home">
+          <Image className="navbar__logo" src="/logo.svg" alt="" width={30} height={30} priority />
+          <span className="navbar__name">Arvex Technology</span>
         </Link>
         <nav className="navbar__links">
           {navigation.map((item) => (
