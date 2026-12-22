@@ -6,8 +6,7 @@ export default function BackButton() {
   const pathname = usePathname();
   const router = useRouter();
 
-  const isNestedPage = pathname.split("/").filter(Boolean).length > 1;
-  if (!isNestedPage) return null;
+  if (pathname === "/") return null;
 
   function goBack() {
     if (window.history.length > 1) {
