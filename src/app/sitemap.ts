@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { siteConfig } from "@/config/site";
 import { ProjectController } from "@/controllers/projectController";
+import { ServiceController } from "@/controllers/serviceController";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
@@ -16,5 +17,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "monthly" as const,
     priority: 0.6,
   }));
-  return [...pages, ...projects];
+  const services = ServiceController.getAll().map((s) => ({
+    url: `${siteConfig.url}/services/${s.id}`,
+    lastModified: now,
+    changeFrequency: "monthly" as const,
+    priority: 0.7,
+  }));
+  return [...pages, ...services, ...projects];
 }

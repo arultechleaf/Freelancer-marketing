@@ -5,7 +5,7 @@ import { Children, useRef, useState, type ReactNode } from "react";
  * Grid on tablet/desktop; on phones (<=640px) a swipeable carousel with
  * scroll-snap, dots and a "1 / N" counter. Layout switches purely in CSS.
  */
-export default function MobileSlider({ children, label }: { children: ReactNode; label: string }) {
+export default function MobileSlider({ children, label, className }: { children: ReactNode; label: string; className?: string }) {
   const items = Children.toArray(children);
   const trackRef = useRef<HTMLDivElement>(null);
   const [active, setActive] = useState(0);
@@ -26,7 +26,7 @@ export default function MobileSlider({ children, label }: { children: ReactNode;
   }
 
   return (
-    <div className="mslider">
+    <div className={className ? `mslider ${className}` : "mslider"}>
       <div ref={trackRef} className="mslider__track" onScroll={onScroll} role="region" aria-label={label}>
         {items.map((child, i) => (
           <div key={i} className="mslider__slide" aria-roledescription="slide" aria-label={`${i + 1} of ${items.length}`}>

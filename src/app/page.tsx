@@ -16,7 +16,7 @@ export default function HomePage() {
       <Hero />
       <TechMarquee skills={ServiceController.getSkills()} />
       <AboutPreview />
-      <ServicesPreview services={ServiceController.getPreview(4)} />
+      <ServicesPreview services={ServiceController.getPreview(6)} />
       <FeaturedProjects projects={ProjectController.getFeatured()} />
       <TechStack skills={ServiceController.getSkills()} />
       <Process />

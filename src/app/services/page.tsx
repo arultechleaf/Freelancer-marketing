@@ -7,7 +7,7 @@ import CTA from "@/components/home/CTA";
 
 export const metadata: Metadata = {
   title: "Services",
-  description: "Arvex Technology services: custom web development, mobile apps, blockchain and Web3, and business software.",
+  description: "Web development, mobile apps, e-commerce, blockchain & Web3, HRMS and business software, CCTV analytics, UI/UX design and SEO services in Chennai by Arvex Technology.",
   alternates: { canonical: "/services" },
 };
 
