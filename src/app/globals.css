@@ -86,6 +86,11 @@ body { transition: background-color 0.3s, color 0.3s; }
 /* ===== Reset ===== */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
+/* Never allow sideways scrolling on phones: off-screen slide-in animations
+   (reveal--right, marquee, blobs) must not widen the page. "clip" keeps the
+   sticky header working; "hidden" is the fallback for older browsers. */
+html, body { max-width: 100%; overflow-x: hidden; }
+@supports (overflow-x: clip) { html, body { overflow-x: clip; } }
 body {
   font-family: var(--font-sans);
   background: var(--color-bg);
