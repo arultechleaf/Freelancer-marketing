@@ -737,7 +737,8 @@ a.card.case-study:hover { transform: none; box-shadow: var(--shadow); }
   animation: wordIn 0.5s var(--ease), gradientShift 5s linear infinite;
 }
 @keyframes wordIn { from { transform: translateY(100%); } to { transform: none; } }
-.rotating-words { overflow: hidden; }
+.rotating-words { overflow: hidden; padding-bottom: 0.15em; }
+.hero__title + .hero__subtitle, .hero__subtitle { margin-top: 0.75rem; }
 [data-theme="light"] .rotating-words__item { background-image: linear-gradient(90deg, #4b3cc9, #007c8a, #4b3cc9); }
 [data-theme="light"] .hero__blob--3 { opacity: 0.12; }
 [data-theme="light"] .hero__blob { opacity: 0.22; }
