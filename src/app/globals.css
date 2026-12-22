@@ -868,3 +868,12 @@ a.card.case-study:hover { transform: none; box-shadow: var(--shadow); }
   .section.page-header, .section.page-header--nested { padding-top: 8.25rem; }
   .back-button { top: calc(var(--nav-h) + 1rem); }
 }
+
+/* ===== Hero buttons on phones: equal width, aligned ===== */
+@media (max-width: 560px) {
+  .hero .actions { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+  .hero .actions .btn { width: 100%; justify-content: center; padding: 0.85rem 0.75rem; font-size: 0.98rem; white-space: nowrap; }
+}
+@media (max-width: 340px) {
+  .hero .actions { grid-template-columns: 1fr; }
+}
