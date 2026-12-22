@@ -213,8 +213,9 @@ a.card:hover, .service-card:hover { transform: translateY(-6px); border-color: v
 .navbar__progress { position: absolute; left: 0; bottom: -1px; height: 2px; background: var(--gradient); transition: width 0.1s linear; }
 
 .back-button {
-  position: fixed;
-  top: calc(var(--nav-h) + 6rem);
+  /* Sits in the empty space above each page heading and scrolls with the page, so it never covers text. */
+  position: absolute;
+  top: calc(var(--nav-h) + 1.25rem);
   left: max(1.5rem, calc((100vw - var(--container)) / 2 + 1.5rem));
   z-index: 40;
   display: inline-flex;
@@ -861,3 +862,8 @@ a.card.case-study:hover { transform: none; box-shadow: var(--shadow); }
 .navbar .theme-toggle { width: 30px; height: 30px; }
 .navbar .theme-toggle svg { width: 15px; height: 15px; }
 .navbar__cta .btn { padding: 0.3rem 0.85rem; font-size: 0.78rem; }
+
+/* ===== Room for the back button above page headings on phones ===== */
+@media (max-width: 768px) {
+  .section.page-header, .section.page-header--nested { padding-top: 7rem; }
+}
