@@ -965,3 +965,19 @@ a.service-card { display: flex; flex-direction: column; color: inherit; text-dec
 @media (min-width: 769px) {
   .svc__crumbs { margin-left: 3.75rem; min-height: 2.75rem; align-items: center; }
 }
+
+/* ===== Project cards: equal heights and aligned rows ===== */
+a.project-card { display: flex; flex-direction: column; height: 100%; }
+.project-card__body { display: flex; flex-direction: column; flex: 1; }
+.project-card__body .card__title {
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  min-height: calc(2 * 1.4em); line-height: 1.4;
+}
+.project-card__body .card__text {
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+  min-height: calc(3 * 1.6em); line-height: 1.6; margin-bottom: 0.9rem;
+}
+.project-card__tags { align-content: flex-start; }
+@media (max-width: 640px) {
+  .project-card__body .card__title, .project-card__body .card__text { min-height: 0; }
+}.project-card__body > .badge { align-self: flex-start; }
