@@ -883,3 +883,10 @@ a.card.case-study:hover { transform: none; box-shadow: var(--shadow); }
 .navbar__logo { width: 30px; height: 30px; flex: none; }
 .navbar__name { font-size: 1.1rem; font-weight: 700; letter-spacing: -0.01em; white-space: nowrap; }
 @media (max-width: 380px) { .navbar__name { font-size: 1rem; } .navbar__logo { width: 26px; height: 26px; } }
+
+/* ===== Wordmark: green initial + navy name ===== */
+.navbar__name { font-family: var(--font-wordmark), var(--font-sans); font-weight: 700; font-size: 1.3rem; letter-spacing: 0; color: #13294b; }
+.navbar__name-initial { color: #15903a; }
+[data-theme="dark"] .navbar__name { color: #f1f5f9; }
+[data-theme="dark"] .navbar__name-initial { color: #22c55e; }
+@media (max-width: 380px) { .navbar__name { font-size: 1.12rem; } }

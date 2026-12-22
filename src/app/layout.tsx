@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Inter, Exo_2 } from "next/font/google";
 import "./globals.css";
 import { siteConfig } from "@/config/site";
 import Navbar from "@/components/layout/Navbar";
@@ -48,6 +48,13 @@ const brandFont = Inter({
   variable: "--font-brand",
 });
 
+const wordmarkFont = Exo_2({
+  subsets: ["latin"],
+  weight: ["700"],
+  display: "swap",
+  variable: "--font-wordmark",
+});
+
 const organizationJsonLd = {
   "@context": "https://schema.org",
   "@type": "Organization",
@@ -70,7 +77,7 @@ const organizationJsonLd = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" data-theme="dark" className={brandFont.variable} suppressHydrationWarning>
+    <html lang="en" data-theme="dark" className={`${brandFont.variable} ${wordmarkFont.variable}`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }} />

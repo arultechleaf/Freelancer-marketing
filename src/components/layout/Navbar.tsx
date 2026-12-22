@@ -20,7 +20,7 @@ export default function Navbar() {
       <div className="navbar__inner">
         <Link href="/" className="navbar__brand" aria-label="Arvex Technology home">
           <Image className="navbar__logo" src="/logo.svg" alt="" width={30} height={30} priority />
-          <span className="navbar__name">Arvex Technology</span>
+          <span className="navbar__name"><span className="navbar__name-initial">A</span>rvex Technology</span>
         </Link>
         <nav className="navbar__links">
           {navigation.map((item) => (
