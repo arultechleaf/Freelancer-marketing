@@ -6,14 +6,18 @@ import ContactForm from "@/components/contact/ContactForm";
 import MapPinIcon from "@/components/ui/MapPinIcon";
 import ContactIcon from "@/components/ui/ContactIcons";
 
-export const metadata: Metadata = { title: "Contact" };
+export const metadata: Metadata = {
+  title: "Contact",
+  description: "Contact Arvex Technology in Chennai, Tamil Nadu for web, mobile and blockchain development. Call, WhatsApp or email us.",
+  alternates: { canonical: "/contact" },
+};
 
 export default function ContactPage() {
   return (
     <section className="section page-header">
       <Container className="split contact-split">
         <div>
-          <SectionTitle eyebrow="Contact" title="Let's work together" align="left" />
+          <SectionTitle eyebrow="Contact" title="Let's work together" align="left" as="h1" />
           <p className="lead">Tell us about your project and we&apos;ll get back to you within 24 hours.</p>
           <address className="contact-address">
             <a className="map-link" href={siteConfig.phoneHref}>
@@ -42,7 +46,7 @@ export default function ContactPage() {
               <span>
                 <strong>{siteConfig.name}</strong>
                 {siteConfig.address.map((line) => <span key={line}>{line}</span>)}
-                <em className="map-link__hint">View on Google Maps ↗</em>
+                <em className="map-link__hint">View on Google Maps â†—</em>
               </span>
             </a>
           </address>

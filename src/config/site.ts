@@ -1,9 +1,21 @@
-export const siteConfig = {
+﻿export const siteConfig = {
   name: "Arvex Technology",
   tagline: "Next-generation technology",
   title: "Arvex Technology | Next-generation technology",
   description: "Arvex Technology builds modern web, mobile, and blockchain solutions for growing businesses.",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
+  keywords: [
+    "Arvex Technology",
+    "software development company Chennai",
+    "web development",
+    "mobile app development",
+    "blockchain development",
+    "Web3 wallet",
+    "HRMS software",
+    "CCTV analytics",
+    "stock management software",
+    "custom software Tamil Nadu",
+  ],
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3005",
   email: "arulkumar471937141@gmail.com",
   phone: "+91 90254 41372",
   phoneHref: "tel:+919025441372",

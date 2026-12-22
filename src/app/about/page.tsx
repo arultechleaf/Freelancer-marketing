@@ -10,6 +10,7 @@ import Reveal from "@/components/animations/Reveal";
 export const metadata: Metadata = {
   title: "About",
   description: "Learn about Arvex Technology, our approach to digital products, and the values behind every project.",
+  alternates: { canonical: "/about" },
 };
 
 const values = [
@@ -32,7 +33,7 @@ export default function AboutPage() {
     <>
       <section className="section page-header">
         <Container className="narrow">
-          <SectionTitle eyebrow="About Arvex" title="Technology. Design. Problem solving." />
+          <SectionTitle eyebrow="About Arvex" title="Technology. Design. Problem solving." as="h1" />
           <p className="lead">Arvex Technology brings 3+ years of experience helping brands launch fast, beautiful websites.</p>
           <p>We care about performance, accessibility, and clear communication. Every project gets our full attention from first call to launch day and beyond.</p>
         </Container>
