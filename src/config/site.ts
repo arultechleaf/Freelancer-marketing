@@ -15,7 +15,7 @@
     "stock management software",
     "custom software Tamil Nadu",
   ],
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3005",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://arvex-technology.vercel.app",
   email: "arulkumar471937141@gmail.com",
   phone: "+91 90254 41372",
   phoneHref: "tel:+919025441372",
