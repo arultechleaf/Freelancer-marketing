@@ -459,7 +459,7 @@ a.card.case-study:hover { transform: none; box-shadow: var(--shadow); }
 .reveal.is-visible { opacity: 1; transform: none; }
 
 .page-transition { animation: pageIn 0.18s var(--ease); }
-@keyframes pageIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+@keyframes pageIn { from { transform: translateY(12px); } to { opacity: 1; transform: none; } }
 
 @media (prefers-reduced-motion: reduce) {
   .service-card__icon, .service-card__icon::after, .service-card:hover .service-card__icon path { animation: none; }
@@ -736,12 +736,17 @@ a.card.case-study:hover { transform: none; box-shadow: var(--shadow); }
   font-weight: 800;
   animation: wordIn 0.5s var(--ease), gradientShift 5s linear infinite;
 }
-@keyframes wordIn { from { opacity: 0; transform: translateY(40%); } to { opacity: 1; transform: none; } }
+@keyframes wordIn { from { transform: translateY(100%); } to { transform: none; } }
+.rotating-words { overflow: hidden; }
 [data-theme="light"] .rotating-words__item { background-image: linear-gradient(90deg, #4b3cc9, #007c8a, #4b3cc9); }
 [data-theme="light"] .hero__blob--3 { opacity: 0.12; }
 [data-theme="light"] .hero__blob { opacity: 0.22; }
 .hero-in { animation-name: heroInClear; }
-@keyframes heroInClear { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+@keyframes heroInClear { from { opacity: 1; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+/* Text stays visible while it slides in, so the largest paint is not delayed (LCP). */
+.hero-in { opacity: 1; }
+.hero__visual.hero-in { opacity: 0; animation-name: heroVisualIn; }
+@keyframes heroVisualIn { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
 
 /* ===== Hero heading alignment ===== */
 .hero__content { max-width: 640px; }
