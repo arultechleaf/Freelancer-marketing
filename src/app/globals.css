@@ -872,10 +872,11 @@ a.card.case-study:hover { transform: none; box-shadow: var(--shadow); }
 /* ===== Hero buttons on phones: equal width, aligned ===== */
 @media (max-width: 560px) {
   .hero .actions { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
-  .hero .actions .btn { width: 100%; justify-content: center; padding: 0.85rem 0.75rem; font-size: 0.98rem; white-space: nowrap; }
+  .hero .actions .btn { width: 100%; justify-content: center; padding: 0.65rem 0.6rem; font-size: 0.9rem; white-space: nowrap; }
 }
-@media (max-width: 340px) {
-  .hero .actions { grid-template-columns: 1fr; }
+@media (max-width: 360px) {
+  .hero .actions { gap: 0.5rem; }
+  .hero .actions .btn { padding: 0.6rem 0.4rem; font-size: 0.82rem; }
 }
 
 /* ===== Brand: icon + name only, no box ===== */
