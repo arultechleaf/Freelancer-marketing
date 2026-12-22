@@ -981,3 +981,8 @@ a.project-card { display: flex; flex-direction: column; height: 100%; }
 @media (max-width: 640px) {
   .project-card__body .card__title, .project-card__body .card__text { min-height: 0; }
 }.project-card__body > .badge { align-self: flex-start; }
+
+/* ===== Wide screens: align header with page content; keep hero text clear of the orbit ===== */
+.navbar__inner { max-width: var(--container); margin-inline: auto; padding-inline: 1.5rem; }
+.hero__title-line { white-space: normal; }
+.hero__content { min-width: 0; }
