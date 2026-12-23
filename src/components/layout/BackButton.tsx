@@ -6,7 +6,10 @@ export default function BackButton() {
   const pathname = usePathname();
   const router = useRouter();
 
-  if (pathname === "/") return null;
+  // Only on inner pages (e.g. /services/web-development, /projects/hrms),
+  // not on the main pages linked from the header (/services, /projects, ...).
+  const isNestedPage = pathname.split("/").filter(Boolean).length > 1;
+  if (!isNestedPage) return null;
 
   function goBack() {
     if (window.history.length > 1) {

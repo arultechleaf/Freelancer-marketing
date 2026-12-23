@@ -865,7 +865,8 @@ a.card.case-study:hover { transform: none; box-shadow: var(--shadow); }
 
 /* ===== Room for the back button above page headings on phones ===== */
 @media (max-width: 768px) {
-  .section.page-header, .section.page-header--nested { padding-top: 8.25rem; }
+  .section.page-header { padding-top: 4.5rem; }
+  .section.page-header--nested { padding-top: 8.25rem; }
   .back-button { top: calc(var(--nav-h) + 1rem); }
 }
 
