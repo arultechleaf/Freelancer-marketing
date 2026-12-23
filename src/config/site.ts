@@ -32,7 +32,7 @@
   },
   socials: {
     whatsapp: "https://wa.me/919025441372",
-    instagram: "https://www.instagram.com/techsoftware_a25",
+    instagram: "https://www.instagram.com/arvex_techsoftware_a25",
     github: "https://github.com",
     linkedin: "https://linkedin.com",
     twitter: "https://x.com",
