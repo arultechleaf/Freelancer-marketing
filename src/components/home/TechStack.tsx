@@ -1,7 +1,7 @@
 import type { Skill } from "@/types/service";
 import Container from "@/components/ui/Container";
 import SectionTitle from "@/components/ui/SectionTitle";
-import Reveal from "@/components/animations/Reveal";
+import MobileSlider from "@/components/ui/MobileSlider";
 import TechLogo from "@/components/ui/TechLogo";
 
 const groups: { key: Skill["category"]; label: string }[] = [
@@ -21,27 +21,24 @@ export default function TechStack({ skills }: { skills: Skill[] }) {
           title="Technologies I work with"
           subtitle={`${skills.length} technologies across frontend, mobile, backend and databases.`}
         />
-        <div className="tech-groups">
+        <MobileSlider label="Technologies" className="mslider--cols-2 mslider--tablet">
           {groups.map((g) => {
             const items = skills.filter((s) => s.category === g.key);
-            if (!items.length) return null;
             return (
               <div key={g.key} className="tech-group">
                 <h3 className="tech-group__title">{g.label}</h3>
                 <div className="tech-grid">
-                  {items.map((s, i) => (
-                    <Reveal key={s.name} delay={i * 80}>
-                      <div className="tech-item" style={{ "--tech-color": s.color } as React.CSSProperties}>
-                        <span className="tech-item__icon"><TechLogo name={s.logo} /></span>
-                        <span className="tech-item__name">{s.name}</span>
-                      </div>
-                    </Reveal>
+                  {items.map((s) => (
+                    <div key={s.name} className="tech-item" style={{ "--tech-color": s.color } as React.CSSProperties}>
+                      <span className="tech-item__icon"><TechLogo name={s.logo} /></span>
+                      <span className="tech-item__name">{s.name}</span>
+                    </div>
                   ))}
                 </div>
               </div>
             );
           })}
-        </div>
+        </MobileSlider>
       </Container>
     </section>
   );
