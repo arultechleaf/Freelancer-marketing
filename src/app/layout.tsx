@@ -67,7 +67,7 @@ const organizationJsonLd = {
   address: {
     "@type": "PostalAddress",
     streetAddress: siteConfig.address.slice(0, 2).join(", "),
-    addressLocality: "Chennai",
+    addressLocality: "Pallipet, Tiruvallur District",
     addressRegion: "Tamil Nadu",
     postalCode: "631203",
     addressCountry: "IN",

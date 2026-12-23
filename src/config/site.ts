@@ -21,9 +21,9 @@
   phoneHref: "tel:+919025441372",
   whatsappHref: "https://wa.me/919025441372",
   address: [
-    "453, Krinar kovail Street",
-    "Mottur Village, Kumarajuprt Post",
-    "Pallipet Taluk, Thiruvalur District, Chennai, 631203",
+    "453, Krishna Kovil Street",
+    "Mottur Village, Kumarajupet Post",
+    "Pallipet Taluk, Tiruvallur District",
     "Tamil Nadu, India",
   ],
   /** Google Maps search for the address above; opens in Maps when clicked. */
