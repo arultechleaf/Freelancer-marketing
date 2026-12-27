@@ -94,7 +94,7 @@ export const projects: Project[] = [
     ],
   },
   {
-    slug: "commercial-web-custom-apps",
+    slug: "crm-software", title: "CRM Software", category: "Business App · Web", summary: "Manage client details, follow-ups and sales in one simple place.", description: "Simple CRM software to manage client details, follow-ups and sales. See every client, remember every follow-up, and grow your sales without missing any customer.", image: "/images/projects/commercial-apps.svg", imageLight: "/images/projects/commercial-apps-light.svg", tags: ["CRM", "Client Management", "Sales", "Follow-up"], year: 2026, featured: true, results: ["Client details in one place", "Follow-up reminders", "Sales tracking"], flow: [{ title: "Add client", text: "Save client name, phone number and enquiry details." }, { title: "Follow up", text: "Get reminders and follow up on time, every time." }, { title: "Track sales", text: "See sales status and grow your business step by step." }], }, { slug: "commercial-web-custom-apps",
     title: "Commercial Websites & Custom Apps",
     category: "Web · UI/UX · Mobile",
     summary: "Commercial websites, customized app UIs and mobile apps.",
