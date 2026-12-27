@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 /** Counts from 0 to `to` when scrolled into view. */
 export default function CountUp({ to, suffix = "", duration = 1500 }: { to: number; suffix?: string; duration?: number }) {
   const ref = useRef<HTMLSpanElement>(null);
-  const [value, setValue] = useState(0);
+  const [value, setValue] = useState(to);
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
