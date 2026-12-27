@@ -8,7 +8,7 @@ export const siteConfig = {
   email: "arulkumar471937141@gmail.com",
   phone: "+91 90254 41372",
   phoneHref: "tel:+919025441372",
-  whatsappHref: "https://wa.me/919025441372",
+  whatsappHref: "https://wa.me/919025441372?text=Hi%20Arvex%20Technologies%2C%20I%20need%20a%20website%20%2F%20app.%20Please%20share%20details.",
   address: [
     "453, Krinar kovail Street",
     "Mottur Village, Kumarajuprt Post",
@@ -20,7 +20,7 @@ export const siteConfig = {
     return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${this.name}, ${this.address.join(", ")}`)}`;
   },
   socials: {
-    whatsapp: "https://wa.me/919025441372",
+    whatsapp: "https://wa.me/919025441372?text=Hi%20Arvex%20Technologies%2C%20I%20need%20a%20website%20%2F%20app.%20Please%20share%20details.",
     instagram: "https://www.instagram.com/arvex_techsoftware_a25",
     github: "https://github.com/arultechleaf",
     linkedin: "https://linkedin.com",
