@@ -4,7 +4,7 @@ import { projects } from "@/data/projects";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = siteConfig.url.replace(/\/$/, "");
-  const staticPages = ["", "/about", "/services", "/projects", "/case-studies", "/contact"];
+  const staticPages = ["", "/about", "/services", "/projects", "/case-studies", "/contact", "/blog"];
   return [
     ...staticPages.map((path) => ({
       url: `${base}${path}`,
