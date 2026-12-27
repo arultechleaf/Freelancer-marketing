@@ -6,7 +6,7 @@ import ContactForm from "@/components/contact/ContactForm";
 import MapPinIcon from "@/components/ui/MapPinIcon";
 import ContactIcon from "@/components/ui/ContactIcons";
 
-export const metadata: Metadata = { title: { absolute: "Arvex Technologies | Contact" }, description: "Contact Arvex Technologies for website and mobile app development in Tamil Nadu. Call or WhatsApp +91 90254 41372.", alternates: { canonical: "/contact" } };
+export const metadata: Metadata = { title: { absolute: "Arvex Technologies" }, description: "Contact Arvex Technologies for website and mobile app development in Tamil Nadu. Call or WhatsApp +91 90254 41372.", alternates: { canonical: "/contact" } };
 
 export default function ContactPage() {
   return (
