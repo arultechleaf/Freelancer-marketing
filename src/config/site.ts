@@ -1,9 +1,10 @@
 export const siteConfig = {
   name: "Arvex Technology",
   tagline: "Next-generation technology",
-  title: "Arvex Technology | Next-generation technology",
-  description: "Arvex Technology builds modern web, mobile, and blockchain solutions for growing businesses.",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
+  title: "Arvex Technologies | Website & Mobile App Developer in Tamil Nadu",
+  description:
+    "Arvex Technologies builds websites and mobile apps for small businesses and startups in Tamil Nadu and online across India. HRMS, CCTV AI analytics, stock management, e-commerce and custom apps.",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://arvex-technology.vercel.app",
   email: "arulkumar471937141@gmail.com",
   phone: "+91 90254 41372",
   phoneHref: "tel:+919025441372",
@@ -20,8 +21,8 @@ export const siteConfig = {
   },
   socials: {
     whatsapp: "https://wa.me/919025441372",
-    instagram: "https://www.instagram.com/techsoftware_a25",
-    github: "https://github.com",
+    instagram: "https://www.instagram.com/arvex_techsoftware_a25",
+    github: "https://github.com/arultechleaf",
     linkedin: "https://linkedin.com",
     twitter: "https://x.com",
   },
