@@ -4,7 +4,7 @@ export const siteConfig = {
   title: "Arvex Technologies | Website & Mobile App Developer in Tamil Nadu",
   description:
     "Arvex Technologies builds websites and mobile apps for small businesses and startups in Tamil Nadu and online across India. HRMS, CCTV AI analytics, stock management, e-commerce and custom apps.",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://arvex-technology.vercel.app",
+  url: "https://arvex-technology.vercel.app",
   email: "arulkumar471937141@gmail.com",
   phone: "+91 90254 41372",
   phoneHref: "tel:+919025441372",
