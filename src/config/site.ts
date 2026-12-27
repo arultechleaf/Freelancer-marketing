@@ -1,5 +1,5 @@
 export const siteConfig = {
-  name: "Arvex Technology",
+  name: "Arvex Technologies",
   tagline: "Next-generation technology",
   title: "Arvex Technologies | Website & Mobile App Developer in Tamil Nadu",
   description:
