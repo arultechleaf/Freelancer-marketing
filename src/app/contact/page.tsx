@@ -13,27 +13,28 @@ export default function ContactPage() {
     <section className="section page-header">
       <Container className="split contact-split">
         <div>
-          <SectionTitle eyebrow="Contact" title="Let's work together" align="left" />
-          <p className="lead">Tell us about your project and we&apos;ll get back to you within 24 hours.</p>
+          <SectionTitle eyebrow="Arvex Technologies" title="Need a Website or App?" align="left" />
+          <p className="lead">Simple. Tell us what you need. We reply within 24 hours. No advance needed to talk.</p>
+          <p>✓ Website  ✓ Mobile App  ✓ Online Shop  ✓ HRMS / Software</p>
           <address className="contact-address">
             <a className="map-link" href={siteConfig.phoneHref}>
               <ContactIcon name="phone" size={22} />
               <span>
-                <strong>Phone</strong>
+                <strong>Call Us</strong>
                 <span>{siteConfig.phone}</span>
               </span>
             </a>
             <a className="map-link" href={siteConfig.whatsappHref} target="_blank" rel="noreferrer">
               <ContactIcon name="whatsapp" size={22} />
               <span>
-                <strong>WhatsApp</strong>
-                <span>Chat with us on {siteConfig.phone}</span>
+                <strong>WhatsApp Us (Fast Reply)</strong>
+                <span>Tap here to chat now</span>
               </span>
             </a>
             <a className="map-link" href={`mailto:${siteConfig.email}`}>
               <ContactIcon name="mail" size={22} />
               <span>
-                <strong>Email</strong>
+                <strong>Email Us</strong>
                 <span>{siteConfig.email}</span>
               </span>
             </a>
