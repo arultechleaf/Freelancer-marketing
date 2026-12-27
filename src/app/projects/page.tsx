@@ -4,7 +4,7 @@ import Container from "@/components/ui/Container";
 import SectionTitle from "@/components/ui/SectionTitle";
 import ProjectGrid from "@/components/projects/ProjectGrid";
 
-export const metadata: Metadata = { title: "Projects" };
+export const metadata: Metadata = { title: { absolute: "Arvex Technologies | Projects" }, description: "Arvex Technologies projects: HRMS, CCTV Camera Analytics AI, Web3 wallet, stock management and commercial websites.", alternates: { canonical: "/projects" } };
 
 export default function ProjectsPage() {
   return (
