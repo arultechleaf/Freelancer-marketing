@@ -28,6 +28,15 @@ export default function BlogPage() {
           <li>✓ HRMS / Staff Software</li>
           <li>✓ Stock Management Software</li>
         </ul>
+        <h2>Trending Services</h2>
+        <p>Most wanted services right now:</p>
+        <ul>
+          <li>🔥 CRM — manage client details, follow-ups and sales</li>
+          <li>🔥 HRMS — staff, attendance and salary in one place</li>
+          <li>🔥 CCTV AI — smart camera analytics for your shop</li>
+          <li>🔥 Website — get found on Google</li>
+          <li>🔥 Mobile App — your business in every pocket</li>
+        </ul>
         <p>Simple price. Fast work. We reply within 24 hours. No advance needed to talk.</p>
         <p>
           <a className="map-link" href={siteConfig.whatsappHref} target="_blank" rel="noreferrer">
