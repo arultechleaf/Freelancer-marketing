@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ServiceController } from "@/controllers/serviceController";
@@ -18,15 +19,11 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const service = ServiceController.getById((await params).id);
   if (!service) return { title: "Service" };
-  const url = `/services/${service.id}`;
-  const title = `${service.title} Services in Chennai`;
-  return {
-    title,
-    description: service.description,
-    alternates: { canonical: url },
-    openGraph: { type: "website", url, title, description: service.description, images: ["/arvex-logo.png"] },
-    twitter: { title, description: service.description },
-  };
+  return pageMetadata({
+    title: `${service.title} Services in Chennai`,
+    description: `${service.description} ${siteConfig.name} serves Chennai and Tamil Nadu. Get a free quote.`,
+    path: `/services/${service.id}`,
+  });
 }
 
 export default async function ServicePage({ params }: Props) {

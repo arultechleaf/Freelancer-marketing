@@ -18,9 +18,9 @@ export default function Navbar() {
   return (
     <header className="navbar">
       <div className="navbar__inner">
-        <Link href="/" className="navbar__brand" aria-label="Arvex Technology home">
+        <Link href="/" className="navbar__brand" aria-label="Arvex Technologies home">
           <Image className="navbar__logo" src="/logo.svg" alt="" width={30} height={30} priority />
-          <span className="navbar__name"><span className="navbar__name-initial">A</span>rvex Technology</span>
+          <span className="navbar__name"><span className="navbar__name-initial">A</span>rvex Technologies</span>
         </Link>
         <nav className="navbar__links">
           {navigation.map((item) => (

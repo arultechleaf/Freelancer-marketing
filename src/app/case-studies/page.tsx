@@ -1,11 +1,17 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { ProjectController } from "@/controllers/projectController";
 import Container from "@/components/ui/Container";
 import SectionTitle from "@/components/ui/SectionTitle";
 import Badge from "@/components/ui/Badge";
 
-export const metadata: Metadata = { title: { absolute: "Arvex Technologies | Case Studies" }, description: "Case studies of websites, mobile apps and software built by Arvex Technologies.", alternates: { canonical: "/case-studies" } };
+export const metadata: Metadata = pageMetadata({
+  title: "Arvex Technologies | Case Studies",
+  description: "Case studies from Arvex Technologies: how we built HRMS, CCTV analytics, stock management and other web and mobile software, and what each one does.",
+  path: "/case-studies",
+  absolute: true,
+});
 
 export default function CaseStudiesPage() {
   return (

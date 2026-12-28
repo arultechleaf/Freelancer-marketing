@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { siteConfig } from "@/config/site";
 import Container from "@/components/ui/Container";
 import SectionTitle from "@/components/ui/SectionTitle";
@@ -6,7 +7,12 @@ import ContactForm from "@/components/contact/ContactForm";
 import MapPinIcon from "@/components/ui/MapPinIcon";
 import ContactIcon from "@/components/ui/ContactIcons";
 
-export const metadata: Metadata = { title: { absolute: "Arvex Technologies" }, description: "Contact Arvex Technologies for website and mobile app development in Tamil Nadu. Call or WhatsApp +91 90254 41372.", alternates: { canonical: "/contact" } };
+export const metadata: Metadata = pageMetadata({
+  title: "Arvex Technologies | Get a Website or App in Tamil Nadu",
+  description: "Contact Arvex Technologies for website and mobile app development in Tamil Nadu. Call or WhatsApp +91 90254 41372.",
+  path: "/contact",
+  absolute: true,
+});
 
 export default function ContactPage() {
   return (
@@ -43,7 +49,7 @@ export default function ContactPage() {
               <span>
                 <strong>{siteConfig.name}</strong>
                 {siteConfig.address.map((line) => <span key={line}>{line}</span>)}
-                <em className="map-link__hint">View on Google Maps â†—</em>
+                <em className="map-link__hint">View on Google Maps ↗</em>
               </span>
             </a>
           </address>

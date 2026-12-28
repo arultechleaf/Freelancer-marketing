@@ -3,7 +3,7 @@ export const siteConfig = {
   tagline: "Next-generation technology",
   title: "Arvex Technologies | Website & Mobile App Developer in Tamil Nadu",
   description:
-    "Arvex Technologies builds websites and mobile apps for small businesses and startups in Tamil Nadu and online across India. HRMS, CCTV AI analytics, stock management, e-commerce and custom apps.",
+    "Arvex Technologies builds websites, mobile apps, HRMS, CCTV AI analytics and online shops for small businesses in Tamil Nadu and across India.",
   keywords: [
     "Arvex Technologies",
     "Arvex Technology",

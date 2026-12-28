@@ -1,43 +1,49 @@
 "use client";
 import { useState } from "react";
 import Button from "@/components/ui/Button";
+import { ContactController } from "@/controllers/contactController";
 
-type Status = "idle" | "loading" | "success" | "error";
+const fields = [
+  { name: "name", label: "Your name", type: "text", autoComplete: "name" },
+  { name: "email", label: "Email", type: "email", autoComplete: "email" },
+  { name: "phone", label: "Phone (optional)", type: "tel", autoComplete: "tel" },
+] as const;
 
 export default function ContactForm() {
-  const [status, setStatus] = useState<Status>("idle");
   const [errors, setErrors] = useState<Record<string, string>>({});
+  const [whatsappUrl, setWhatsappUrl] = useState<string | null>(null);
 
-  async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
+  function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    const form = e.currentTarget;
-    setStatus("loading");
+    const result = ContactController.validate(Object.fromEntries(new FormData(e.currentTarget)));
+    if (!result.ok) {
+      setErrors(result.errors);
+      setWhatsappUrl(null);
+      return;
+    }
     setErrors({});
-    const res = await fetch("/api/contact", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(Object.fromEntries(new FormData(form))),
-    });
-    if (res.ok) { setStatus("success"); form.reset(); return; }
-    const data = await res.json().catch(() => ({}));
-    setErrors(data.errors ?? {});
-    setStatus("error");
+    const url = ContactController.whatsappUrl(result.data);
+    setWhatsappUrl(url);
+    // Must run directly in the submit handler, or browsers block the new tab.
+    const tab = window.open(url, "_blank");
+    if (tab) tab.opener = null;
+    else window.location.href = url;
   }
 
   return (
     <form className="form" onSubmit={onSubmit} noValidate>
-      {(["name", "email", "phone"] as const).map((f) => (
-        <label key={f} className="form__field form__field--float">
+      {fields.map((f) => (
+        <label key={f.name} className="form__field form__field--float">
           <input
             className="form__input"
-            name={f}
-            type={f === "email" ? "email" : f === "phone" ? "tel" : "text"}
+            name={f.name}
+            type={f.type}
             placeholder=" "
-            autoComplete={f === "email" ? "email" : f === "phone" ? "tel" : "name"}
-            aria-invalid={!!errors[f]}
+            autoComplete={f.autoComplete}
+            aria-invalid={!!errors[f.name]}
           />
-          <span className="form__label">{f === "name" ? "Your name" : f === "phone" ? "Phone (optional)" : "Email"}</span>
-          {errors[f] && <span className="form__error">{errors[f]}</span>}
+          <span className="form__label">{f.label}</span>
+          {errors[f.name] && <span className="form__error">{errors[f.name]}</span>}
         </label>
       ))}
       <label className="form__field form__field--float">
@@ -45,10 +51,13 @@ export default function ContactForm() {
         <span className="form__label">Project details</span>
         {errors.message && <span className="form__error">{errors.message}</span>}
       </label>
-      <Button type="submit" disabled={status === "loading"}>
-        {status === "loading" ? "Sending..." : "Send message"}
-      </Button>
-      {status === "success" && <p className="form__success">Thanks! We&apos;ll reply within 24 hours.</p>}
+      <Button type="submit">Send on WhatsApp</Button>
+      {whatsappUrl && (
+        <p className="form__success" role="status">
+          Almost done! Tap Send in WhatsApp to send us your message.{" "}
+          <a href={whatsappUrl} target="_blank" rel="noreferrer"><u>Open WhatsApp again</u></a>
+        </p>
+      )}
     </form>
   );
 }

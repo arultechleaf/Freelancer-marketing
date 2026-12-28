@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { Inter, Exo_2 } from "next/font/google";
 import "./globals.css";
 import { siteConfig } from "@/config/site";
@@ -9,31 +10,15 @@ import PageTransition from "@/components/animations/PageTransition";
 import { themeInitScript } from "@/lib/theme";
 
 export const metadata: Metadata = {
+  ...pageMetadata({ title: siteConfig.title, description: siteConfig.description, path: "/" }),
   metadataBase: new URL(siteConfig.url),
   title: { default: siteConfig.title, template: `%s | ${siteConfig.name}` },
-  description: siteConfig.description,
   keywords: siteConfig.keywords,
   applicationName: siteConfig.name,
   authors: [{ name: siteConfig.name, url: siteConfig.url }],
   creator: siteConfig.name,
   publisher: siteConfig.name,
-  alternates: { canonical: "/" },
-  icons: { icon: "/logo.svg", apple: "/arvex-logo.png" },
-  openGraph: {
-    type: "website",
-    locale: "en_IN",
-    url: "/",
-    siteName: siteConfig.name,
-    title: siteConfig.title,
-    description: siteConfig.description,
-    images: [{ url: "/arvex-logo.png", alt: siteConfig.name }],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: siteConfig.title,
-    description: siteConfig.description,
-    images: ["/arvex-logo.png"],
-  },
+  icons: { icon: "/logo.svg", apple: "/arvex-icon.png" },
   verification: { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION },
   robots: {
     index: true,
@@ -60,7 +45,7 @@ const organizationJsonLd = {
   "@type": "ProfessionalService",
   name: siteConfig.name,
   url: siteConfig.url,
-  logo: `${siteConfig.url}/arvex-logo.png`,
+  logo: `${siteConfig.url}/arvex-icon.png`,
   description: siteConfig.description,
   email: siteConfig.email,
   telephone: siteConfig.phone,

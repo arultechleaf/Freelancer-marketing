@@ -18,7 +18,7 @@ export default function Footer() {
     <footer className="footer">
       <div className="container footer__inner">
         <div>
-          <h3 className="footer__brand navbar__name"><span className="navbar__name-initial">A</span>rvex Technology</h3>
+          <h3 className="footer__brand navbar__name"><span className="navbar__name-initial">A</span>rvex Technologies</h3>
           <p className="footer__text">{siteConfig.tagline}</p>
           <address className="footer__address">
             <a className="map-link" href={siteConfig.mapsUrl} target="_blank" rel="noreferrer" title="Open in Google Maps">
@@ -42,6 +42,10 @@ export default function Footer() {
               {n.label}
             </Link>
           ))}
+          <Link href="/blog" className="footer__link">
+            <Icon name="trending" size={16} />
+            Website for small business
+          </Link>
         </nav>
         <div className="footer__links">
           {Object.entries(siteConfig.socials).map(([k, v]) => (

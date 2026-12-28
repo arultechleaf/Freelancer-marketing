@@ -17,7 +17,7 @@ export default function MobileMenu({ open, onClose }: { open: boolean; onClose: 
         <div className="mobile-menu__header">
           <Link href="/" className="mobile-menu__brand" onClick={onClose}>
             <Image src="/logo.svg" alt="" width={32} height={32} />
-            <span className="navbar__name"><span className="navbar__name-initial">A</span>rvex Technology</span>
+            <span className="navbar__name"><span className="navbar__name-initial">A</span>rvex Technologies</span>
           </Link>
           <button className="mobile-menu__close" aria-label="Close menu" onClick={onClose}>✕</button>
         </div>

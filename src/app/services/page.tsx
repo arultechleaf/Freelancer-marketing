@@ -1,11 +1,17 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { ServiceController } from "@/controllers/serviceController";
 import Container from "@/components/ui/Container";
 import SectionTitle from "@/components/ui/SectionTitle";
 import ServiceList from "@/components/services/ServiceList";
 import CTA from "@/components/home/CTA";
 
-export const metadata: Metadata = { title: { absolute: "Arvex Technologies | Website & Mobile App Development Services" }, description: "Website development, mobile apps, e-commerce, HRMS and custom software services by Arvex Technologies in Tamil Nadu.", alternates: { canonical: "/services" } };
+export const metadata: Metadata = pageMetadata({
+  title: "Arvex Technologies | Website & Mobile App Development Services",
+  description: "Website development, mobile apps, e-commerce, HRMS and custom software services by Arvex Technologies in Tamil Nadu.",
+  path: "/services",
+  absolute: true,
+});
 
 export default function ServicesPage() {
   return (

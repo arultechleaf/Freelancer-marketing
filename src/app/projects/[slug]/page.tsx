@@ -1,4 +1,6 @@
 ﻿import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
+import { siteConfig } from "@/config/site";
 import { notFound } from "next/navigation";
 import { ProjectController } from "@/controllers/projectController";
 import Container from "@/components/ui/Container";
@@ -12,16 +14,13 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const project = ProjectController.getBySlug((await params).slug);
-  const { slug } = await params;
   if (!project) return { title: "Project" };
-  const url = `/projects/${slug}`;
-  return {
+  return pageMetadata({
     title: project.title,
-    description: project.summary,
-    alternates: { canonical: url },
-    openGraph: { type: "article", url, title: project.title, description: project.summary, images: [project.image ?? "/arvex-logo.png"] },
-    twitter: { title: project.title, description: project.summary },
-  };
+    description: `${project.summary} A project by ${siteConfig.name}, web and mobile app developers in Tamil Nadu.`,
+    path: `/projects/${project.slug}`,
+    type: "article",
+  });
 }
 
 export default async function ProjectPage({ params }: Props) {

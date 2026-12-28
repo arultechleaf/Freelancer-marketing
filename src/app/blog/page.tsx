@@ -1,16 +1,22 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { siteConfig } from "@/config/site";
 import Container from "@/components/ui/Container";
 import SectionTitle from "@/components/ui/SectionTitle";
 
-export const metadata: Metadata = { title: { absolute: "Arvex Technologies | Website for Small Business" }, description: "Need a website for your small business? Arvex Technologies builds simple, fast websites and mobile apps in Tamil Nadu. Chat on WhatsApp.", alternates: { canonical: "/blog" } };
+export const metadata: Metadata = pageMetadata({
+  title: "Arvex Technologies | Website for Small Business",
+  description: "Need a website for your small business? Arvex Technologies builds simple, fast websites and mobile apps in Tamil Nadu. Chat on WhatsApp.",
+  path: "/blog",
+  absolute: true,
+});
 
 export default function BlogPage() {
   return (
     <section className="section page-header">
       <Container>
-        <SectionTitle eyebrow="Arvex Technologies" title="Need a Website for Your Small Business?" align="left" />
+        <SectionTitle eyebrow="Arvex Technologies" title="Need a Website for Your Small Business?" align="left" as="h1" />
         <p className="lead">Your customers search on Google first. A simple website helps them find you, trust you, and call you.</p>
         <h2>How a website helps you</h2>
         <ul>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { ServiceController } from "@/controllers/serviceController";
 import Container from "@/components/ui/Container";
 import SectionTitle from "@/components/ui/SectionTitle";
@@ -7,11 +8,11 @@ import Process from "@/components/home/Process";
 import CTA from "@/components/home/CTA";
 import Reveal from "@/components/animations/Reveal";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "About",
-  description: "Learn about Arvex Technology, our approach to digital products, and the values behind every project.",
-  alternates: { canonical: "/about" },
-};
+  description: "Arvex Technologies is a web, mobile app and software development team in Tamil Nadu. See our story, our values and how we work with growing businesses.",
+  path: "/about",
+});
 
 const values = [
   {
@@ -34,7 +35,7 @@ export default function AboutPage() {
       <section className="section page-header">
         <Container className="narrow">
           <SectionTitle eyebrow="About Arvex" title="Technology. Design. Problem solving." as="h1" />
-          <p className="lead">Arvex Technology brings 3+ years of experience helping brands launch fast, beautiful websites.</p>
+          <p className="lead">Arvex Technologies brings 3+ years of experience helping brands launch fast, beautiful websites.</p>
           <p>We care about performance, accessibility, and clear communication. Every project gets our full attention from first call to launch day and beyond.</p>
         </Container>
       </section>
@@ -47,7 +48,7 @@ export default function AboutPage() {
               align="left"
             />
             <p className="lead">
-              Arvex Technology helps startups and businesses turn ideas into practical digital products.
+              Arvex Technologies helps startups and businesses turn ideas into practical digital products.
             </p>
             <p>
               From a first website to a complex business platform, we combine thoughtful design with dependable
