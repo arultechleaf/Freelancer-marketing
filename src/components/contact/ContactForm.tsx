@@ -26,17 +26,17 @@ export default function ContactForm() {
 
   return (
     <form className="form" onSubmit={onSubmit} noValidate>
-      {(["name", "email"] as const).map((f) => (
+      {(["name", "email", "phone"] as const).map((f) => (
         <label key={f} className="form__field form__field--float">
           <input
             className="form__input"
             name={f}
-            type={f === "email" ? "email" : "text"}
+            type={f === "email" ? "email" : f === "phone" ? "tel" : "text"}
             placeholder=" "
-            autoComplete={f === "email" ? "email" : "name"}
+            autoComplete={f === "email" ? "email" : f === "phone" ? "tel" : "name"}
             aria-invalid={!!errors[f]}
           />
-          <span className="form__label">{f === "name" ? "Your name" : "Email"}</span>
+          <span className="form__label">{f === "name" ? "Your name" : f === "phone" ? "Phone (optional)" : "Email"}</span>
           {errors[f] && <span className="form__error">{errors[f]}</span>}
         </label>
       ))}

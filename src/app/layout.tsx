@@ -57,7 +57,7 @@ const wordmarkFont = Exo_2({
 
 const organizationJsonLd = {
   "@context": "https://schema.org",
-  "@type": "Organization",
+  "@type": "ProfessionalService",
   name: siteConfig.name,
   url: siteConfig.url,
   logo: `${siteConfig.url}/arvex-logo.png`,
@@ -72,7 +72,8 @@ const organizationJsonLd = {
     postalCode: "631203",
     addressCountry: "IN",
   },
-  sameAs: [siteConfig.socials.instagram],
+  areaServed: ["Tamil Nadu", "India", "Online"],
+  sameAs: [siteConfig.socials.instagram, siteConfig.socials.github],
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

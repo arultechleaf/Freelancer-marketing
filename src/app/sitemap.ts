@@ -5,7 +5,7 @@ import { ServiceController } from "@/controllers/serviceController";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
-  const pages = ["", "/about", "/services", "/projects", "/case-studies", "/contact"].map((path) => ({
+  const pages = ["", "/about", "/services", "/projects", "/case-studies", "/contact", "/blog"].map((path) => ({
     url: `${siteConfig.url}${path}`,
     lastModified: now,
     changeFrequency: "monthly" as const,

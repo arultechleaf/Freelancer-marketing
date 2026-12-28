@@ -5,11 +5,7 @@ import Container from "@/components/ui/Container";
 import SectionTitle from "@/components/ui/SectionTitle";
 import Badge from "@/components/ui/Badge";
 
-export const metadata: Metadata = {
-  title: "Case Studies",
-  description: "Case studies showing how Arvex Technology delivers web, mobile and blockchain solutions with measurable results.",
-  alternates: { canonical: "/case-studies" },
-};
+export const metadata: Metadata = { title: { absolute: "Arvex Technologies | Case Studies" }, description: "Case studies of websites, mobile apps and software built by Arvex Technologies.", alternates: { canonical: "/case-studies" } };
 
 export default function CaseStudiesPage() {
   return (

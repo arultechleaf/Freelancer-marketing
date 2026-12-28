@@ -4,7 +4,7 @@ import SectionTitle from "@/components/ui/SectionTitle";
 import CountUp from "@/components/animations/CountUp";
 
 const stats = [
-  { to: 10, suffix: "+", label: "Projects" },
+  { to: 6, suffix: "+", label: "Projects" },
   { to: 3, suffix: " yrs", label: "Experience" },
   { to: 30, suffix: "+", label: "Happy clients" },
 ];

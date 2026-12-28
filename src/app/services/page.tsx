@@ -5,11 +5,7 @@ import SectionTitle from "@/components/ui/SectionTitle";
 import ServiceList from "@/components/services/ServiceList";
 import CTA from "@/components/home/CTA";
 
-export const metadata: Metadata = {
-  title: "Services",
-  description: "Web development, mobile apps, e-commerce, blockchain & Web3, HRMS and business software, CCTV analytics, UI/UX design and SEO services in Chennai by Arvex Technology.",
-  alternates: { canonical: "/services" },
-};
+export const metadata: Metadata = { title: { absolute: "Arvex Technologies | Website & Mobile App Development Services" }, description: "Website development, mobile apps, e-commerce, HRMS and custom software services by Arvex Technologies in Tamil Nadu.", alternates: { canonical: "/services" } };
 
 export default function ServicesPage() {
   return (
